@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Registration Form</title>
+  <style>
+    body {
+      background-color: rgb(237, 227, 234);
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .form-container {
+      background-color: rgb(222, 138, 212);
+      padding: 20px 30px;
+      border-radius: 8px;
+      width: 320px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    .form-container h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: rgb(98, 0, 100);
+    }
+    .form-group {
+      margin-bottom: 15px;
+    }
+    label {
+      display: block;
+      margin-bottom: 5px;
+      color: black;
+      font-weight: bold;
+    }
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 8px;
+      box-sizing: border-box;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    textarea {
+      resize: vertical;
+      height: 80px;
+    }
+    .btn {
+      background-color: rgb(21, 6, 4);
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 4px;
+      width: 100%;
+      font-size: 1em;
+    }
+    .btn:hover {
+      background-color: #006400;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="form-container">
+    <h2>Registration Form</h2>
+    <form action="#" method="post">
+      <div class="form-group">
+        <label for="name">Name:</label>
+        <input id="name" name="name" type="text" required>
+      </div>
+      <div class="form-group">
+        <label for="email">Email:</label>
+        <input id="email" name="email" type="email" required>
+      </div>
+      <div class="form-group">
+        <label for="password">Password:</label>
+        <input id="password" name="password" type="password" required>
+      </div>
+      <div class="form-group">
+        <label for="phone">Phone Number:</label>
+        <input id="phone" name="phone" type="text">
+      </div>
+      <div class="form-group">
+        <label for="gender">Gender:</label>
+        <select id="gender" name="gender">
+          <option value="">Select</option>
+          <option value="Male">Male</option>
+          <option value="Female">Female</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="language">Language:</label>
+        <input id="language" name="language" type="text">
+      </div>
+      <div class="form-group">
+        <label for="zip">Zip code:</label>
+        <input id="zip" name="zip" type="text">
+      </div>
+      <div class="form-group">
+        <label for="about">About:</label>
+        <textarea id="about" name="about"></textarea>
+      </div>
+      <button type="submit" class="btn">Register</button>
+    </form>
+  </div>
+
+</body>
+</html>
